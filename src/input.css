@@ -1,1 +1,52 @@
 @import "tailwindcss";
+
+@theme {
+  /* color*/
+  --color-cyber-dark: #0d0211;
+  --color-cyber-yellow: #f8e602;
+  --color-cyber-cyan: #00f0ff;
+  --color-cyber-green: #4bff21;
+  --color-cyber-purple: #772289;
+  --color-cyber-light-purple: #f4d5fd;
+
+  /* font */
+  --font-orbitron: "Orbitron", sans-serif;
+  --font-tech-mono: "Share Tech Mono", monospace;
+
+  /* box shadow */
+  --shadow-neon-yellow:
+    0 0 5px #f8e602, 0 0 10px #f8e602, 0 0 20px #f8e602, 0 0 40px #f8e602;
+  --shadow-neon-cyan:
+    0 0 5px #00f0ff, 0 0 10px #00f0ff, 0 0 20px #00f0ff, 0 0 40px #00f0ff;
+  --shadow-neon-green:
+    0 0 5px #4bff21, 0 0 10px #4bff21, 0 0 20px #4bff21, 0 0 40px #4bff21;
+}
+
+/* Custom Utilities*/
+@utility text-glow-yellow {
+  text-shadow: 0 0 5px #f8e602;
+}
+
+@utility text-glow-cyan {
+  text-shadow: 0 0 5px #00f0ff;
+}
+
+@utility text-glow-green {
+  text-shadow: 0 0 5px #4bff21;
+}
+
+@keyframes cyber-color-shift {
+  0%,
+  100% {
+    color: #00f0ff;
+    text-shadow: 0 0 8px rgba(0, 255, 255, 0.6);
+  }
+  50% {
+    color: #f8e602;
+    text-shadow: 0 0 8px rgba(255, 255, 0, 0.6);
+  }
+}
+
+.animate-cyber-shift {
+  animation: cyber-color-shift 1.5s infinite ease-in-out;
+}

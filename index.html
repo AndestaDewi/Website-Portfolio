@@ -5,23 +5,27 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Portfolio Andesta</title>
-    <link href="src/input.css" rel="stylesheet" />
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700&display=swap" rel="stylesheet">
+    
+    <link href="./src/output.css" rel="stylesheet"> 
 </head>
 
-<body>
+<body class="bg-cyber-dark text-cyber-light-purple font-tech-mono">
     <!-- header start -->
-    <header class="bg-white/80 backdrop-blur-sm fixed top-0 left-0 right-0 z-50 border-b border-gray/30">
+    <header class="bg-cyber-dark/80 backdrop-blur-sm fixed top-0 left-0 right-0 z-50 border-b border-cyber-cyan">
         <div class="container mx-auto px-4">
             <nav class="flex items-center justify-between h-16">
-                <div class="text-2xl font-bold">
+                <div class="text-2xl font-orbitron font-bold text-cyber-cyan text-glow-cyan will-change-auto animate-cyber-shift">
                     <a href="#">ANDESTA DEWI</a>
                 </div>
                 <ul class="flex space-x-4">
-                    <li><a href="#home" class="text-gray-700 hover:text-blue-500">Home</a></li>
-                    <li><a href="#about" class="text-gray-700 hover:text-blue-500">About</a></li>
-                    <li><a href="#skills" class="text-gray-700 hover:text-blue-500">Skills</a></li>
-                    <li><a href="#projects" class="text-gray-700 hover:text-blue-500">Projects</a></li>
-                    <li><a href="#contact" class="text-gray-700 hover:text-blue-500">Contact</a></li>
+                    <li><a href="#home" class="hover:text-cyber-yellow transition-colors duration-300">HOME</a></li>
+                    <li><a href="#about" class="hover:text-cyber-yellow transition-colors duration-300">ABOUT</a></li>
+                    <li><a href="#projects" class="hover:text-cyber-yellow transition-colors duration-300">PROJECTS</a></li>
+                    <li><a href="#contact" class="hover:text-cyber-yellow transition-colors duration-300">CONTACT</a></li>
                 </ul>
             </nav>
         </div>
@@ -30,71 +34,56 @@
 
     <main>
         <!-- hero section start -->
-        <section id="home" class="pt=36">
-            <div class="container">
-                <div class="flex flex-warp">
-                    <div class="w-full self-center px-4">
-                        <h1 class="text-base font-semibold">WELCOME</h1>
-                        <h2 class="text-2xl font-bold">TO MY PORTFOLIO</h2>
-                    </div>
-                </div>
+        <section id="home" class="min-h-screen bg-linear-to-br from-cyber-dark via-cyber-purple/20 to-cyber-dark flex items-center justify-center text-center relative overflow-hidden pt-36">
+            <div class="absolute inset-0 bg-grid-cyber-purple/10"></div>
+                <div class="relative z-10 p-4">
+                <h1 class="text-5xl md:text-7xl font-orbitron font-bold text-cyber-yellow text-glow-yellow mb-4">WELCOME</h1>
+                <p class="text-xl md:text-2xl text-cyber-cyan mb-8 text-center">Portfolio Andesta Dewi</p>
+                <a href="#projects" class="bg-cyber-yellow text-cyber-dark font-bold py-3 px-8 rounded-sm hover:bg-cyber-cyan hover:text-cyber-dark transition-all duration-300 shadow-neon-yellow hover:shadow-neon-cyan">
+                    MY PROJECTS
+                </a>
             </div>
         </section>
         <!-- hero section end -->
 
         <!-- about section start -->
-        <section id="about" class="pt-36">
-            <div class="container">
-                <div class="flex flex-warp">
+        <section id="about" class="py-20 bg-cyber-dark/80 backdrop-blur-sm relative overflow-hidden pt-36">
+            <div class="container mx-auto px-4">
+                <h2 class="text-4xl font-orbitron text-center mb-12 text-cyber-green text-glow-green">ABOUT ME</h2>
+                <div class="max-w-3xl mx-auto flex flex-wrap items-center justify-center">
                     <div class="w-full self-center px-4">
-                        <h2 class="text-2xl font-bold">ABOUT ME</h2>
-                        <p class="text-base font-medium text-justify">I am a passionate web developer with experience in creating responsive and user-friendly websites. I enjoy solving problems and learning new technologies.</p>
+                        <p class="text-base font-medium text-justify">HI! I am Andesta Dewi a student of Informatics Engineering. I enjoy solving problems and learning new technologies. in other side, I am also do creative hobbies like music and art.</p>
                     </div>
                 </div>
             </div>
         </section>
         <!-- about section end -->
 
-        <!-- skills section start -->
-        <section id="skills" class="pt-36">
-            <div class="container">
-                <div class="flex flex-warp">
-                    <div class="w-full self-center px-4">
-                        <h2 class="text-2xl font-bold">MY SKILLS</h2>
-                        <p class="text-base font-medium text-justify">I have experience in HTML, CSS, JavaScript, and various web development frameworks. I am also familiar with version control systems like Git.</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-        <!-- skills section end -->
-
         <!-- projects section start -->
-        <section id="projects" class="pt-36">
-            <div class="container">
-                <div class="flex flex-warp">
-                    <div class="w-full self-center px-4">
-                        <h2 class="text-2xl font-bold">MY PROJECTS</h2>
-                        <p class="text-base font-medium text-justify">Here are some of the projects I've worked on:</p>
+        <section id="projects" class="py-20 bg-cyber-dark/80 backdrop-blur-sm relative overflow-hidden pt-36">
+            <div class="container mx-auto px-4">
+                <h2 class="text-4xl font-orbitron text-center mb-12 text-cyber-green text-glow-green">MY PROJECTS</h2>
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
 
                         <!-- Project 1 -->
-                        <div>
-                            <h3>Project 1 (personal project): Link in Bio</h3>
-                            <p>Description: A simple link-in-bio page for social media profiles.</p>
-                            <a href="https://desandesta-links.vercel.app" target="_blank" class="text-blue-500 hover:text-blue-700">View Project</a>
+                        <div class="bg-cyber-purple/20 border border-cyber-purple/50 p-6 rounded-md hover:border-cyber-cyan transition-colors">
+                            <h3 class="text-2xl font-orbitron text-cyber-yellow mb-3">Project 1: Link in Bio</h3>
+                            <p class="md-4">Description: A simple link-in-bio page for social media profiles.</p>
+                            <a href="https://desandesta-links.vercel.app" target="_blank" class="text-cyber-cyan hover:text-cyber-yellow">View Project</a>
                         </div>
 
                         <!-- Project 2 -->
-                        <div>
-                            <h3>Project 2 (team project): UI/UX Design</h3>
-                            <p>Description: A UI/UX design project for a mobile application.</p>
-                            <a href="https://github.com/AndestaDewi" target="_blank" class="text-blue-500 hover:text-blue-700">View Project</a>
+                        <div class="bg-cyber-purple/20 border border-cyber-purple/50 p-6 rounded-md hover:border-cyber-cyan transition-colors">
+                            <h3 class="text-2xl font-orbitron text-cyber-yellow mb-3">Project 2: UI/UX Design</h3>
+                            <p class="md-4">Description: A UI/UX design project for a mobile application.</p>
+                            <a href="https://www.figma.com/design/bXYo8EKWoYluYNVh9vDZPa/TEAM-4?m=auto&t=7RTAydjrlFgPWkHs-6" target="_blank" class="text-cyber-cyan hover:text-cyber-yellow">View Project</a>
                         </div>
 
                         <!-- Project 3 -->
-                        <div>
-                            <h3>Project 3 (personal project): Web Application</h3>
-                            <p>Description: A web application for managing and tracking UMKM (Small and Medium Enterprises) data.</p>
-                            <a href="https://github.com/AndestaDewi/ASTA-WEB-APP-UMKM" target="_blank" class="text-blue-500 hover:text-blue-700">View Project</a>
+                        <div class="bg-cyber-purple/20 border border-cyber-purple/50 p-6 rounded-md hover:border-cyber-cyan transition-colors">
+                            <h3 class="text-2xl font-orbitron text-cyber-yellow mb-3">Project 3: Web App</h3>
+                            <p class="md-4">Description: A web application for managing and tracking UMKM (Small and Medium Enterprises) data.</p>
+                            <a href="https://github.com/AndestaDewi/ASTA-WEB-APP-UMKM" target="_blank" class="text-cyber-cyan hover:text-cyber-yellow">View Project</a>
                         </div>
                         
                     </div>
@@ -104,25 +93,31 @@
         <!-- projects section end -->
 
         <!-- contact section start -->
-        <section id="contact" class="pt-36">
-            <div class="container">
-                <div class="flex flex-warp">
+        <section id="contact" class="min-h-screen flex items-center justify-center text-center bg-cyber-dark relative overflow-hidden pt-36">
+            <div class="container mx-auto px-4">
                     <div class="w-full self-center px-4">
-                        <h2 class="text-2xl font-bold">CONTACT ME</h2>
-                        <p class="text-base font-medium text-justify">Feel free to reach out to me if you have any questions or opportunities!</p>
-                        <a href="https://www.linkedin.com/in/andestadewi/" target="_blank" class="text-blue-500 hover:text-blue-700">Connect with me on LinkedIn</a>
-                        <a href="https://github.com/andestadewi" target="_blank" class="text-blue-500 hover:text-blue-700">View my GitHub profile</a>
+                        <h2 class="text-4xl font-orbitron text-center mb-12 text-cyber-green text-glow-green">CONTACT ME</h2>
+                        <p class="text-base font-medium text-center pb-4">Feel free to reach out to me if you have any questions or opportunities!</p>
+                        <div class="flex justify-center space-x-4 mt-8">
+                            <!-- LinkedIn Icon -->
+                        <a href="https://www.linkedin.com/in/andestadewi/" target="_blank" class="text-cyber-cyan hover:text-cyber-yellow transition-all duration-300">
+                            <svg class="w-10 h-10 fill-current" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+                        </a>
+                            <!-- GitHub Icon -->
+                        <a href="https://github.com/andestadewi" target="_blank" class="text-cyber-cyan hover:text-cyber-yellow transition-all duration-300">
+                            <svg class="w-10 h-10 fill-current" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><title>GitHub</title><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+                        </a>
+                        </div>
                     </div>
-                </div>
             </div>
         </section>
         <!-- contact section end -->
     </main>
 
     <!-- footer start -->
-    <footer class="bg-gray-800 text-white py-10">
-        <div class="container">
-            <p class="text-center">© 2026 Andesta Dewi. All rights reserved.</p>
+    <footer class="bg-cyber-dark/80 backdrop-blur-sm border-t border-cyber-cyan py-4 mt-8">
+        <div class="container mx-auto px-4 text-center text-cyber-cyan">
+            <p>© 2026 Andesta Dewi. All rights reserved.</p>
         </div>
     </footer>
     <!-- footer end -->
